@@ -7,6 +7,7 @@
 body
 {
     background-color: beige;
+    background-image: -webkit-linear-gradient(120deg,#313131 50%,#4f5355 50%);
 }
 .container{
     max-width: 600px;
@@ -24,11 +25,25 @@ body
     font-size: 20px;
 }
 
+.form_container{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
 .form_container {
     display: flex;
     flex-direction: column;
     font-weight: bolder;
 }
+
+.form_control{
+    display: flex;
+    flex-direction: column;
+    font-weight: bolder;
+}
+
 
 label{
     font-size: 15px;
@@ -70,3 +85,19 @@ button:hover{
     cursor: pointer;
     
 }
+
+.textarea_control {
+    grid-column: 1 / span 2;
+    font-weight: bolder;
+}
+
+.textarea_control textarea {
+    width: 100%;
+}
+
+@media (max-width:460px) {
+    .textarea_control {
+        grid-column: 1 / span 1;
+    };
+}
+

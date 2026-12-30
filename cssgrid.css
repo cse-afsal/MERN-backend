@@ -1,0 +1,27 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 30px;
+}
+
+.grid-container {
+    display: grid;
+    /* grid-template-columns: 2fr 3fr; */
+    /*grid-template-columns: repeat(5,100px);*/
+    grid-template-columns: 100px 150px;
+    grid-template-rows: 200px;
+    grid-column-gap: 20px;
+    grid-row-gap: 20px;
+    height: 100vh;
+    border: 10px solid #d8928B;
+    justify-items: center;
+    justify-content: center;
+    
+}
+
+.grid-item{
+    background-color: rgb(33, 118, 90);
+    border: 4px solid blanchedalmond;
+    padding: 20px;
+}
