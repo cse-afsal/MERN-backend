@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>animation</title>
+        <meta charset="UTF-8">
+        <style type="text/css">
+            body {
+               padding: 50px;
+            }
+            .box {
+              background-color: brown;
+              width: 200px;
+              height: 200px;
+              position: relative;
+              display: inline-block;
+
+              animation-name: myframes;
+              animation-duration: 02s;
+              animation-iteration-count: 0;
+              animation-timing-function: ease-in-out;
+              animation-delay: 1s;
+              animation-direction: backwards;
+              animation-play-state: running;
+    
+             
+
+            }
+
+           @keyframes myframes{
+            
+                0%{
+                    height: 200px;
+                    width: 200px;
+                    background-color: rgb(11, 26, 114);
+                }
+                50%{
+                    background-color: blueviolet;
+                }
+                100%{
+                    height: 500px;
+                    width: 10px;
+                    background-color: aqua;
+                }
+            }
+
+            .parent {
+                background-color: aquamarine;
+                padding: 200px;
+                width: 150px;
+                height: 150px;
+            }
+            .child {
+                background-color: rgb(64, 9, 153);
+                padding: 100px;
+                width: 50px;
+                height: 50px;
+                
+                animation-name: childbox;
+                animation-duration: 2s;
+                animation-timing-function: ease-in-out;
+                animation-delay: 0s;
+                animation-direction: forwards;
+                animation-play-state: running;
+                animation-iteration-count: 0;
+            }
+
+            @keyframes childbox {
+                0% {
+                    background-color: blue;
+                    padding: 0px;
+                    border-top: 0px;
+                }
+                100% {
+                    background-color: rgb(1, 153, 52);
+                }
+            }
+            .parent:hover .child {
+                transform: rotate(145deg);
+                transform: translateX(100%);
+        
+               
+            }
+
+
+        </style>
+    </head>
+    <body>
+     <div class="box"></div>
+    <div class="parent">
+    <div class="child"></div>
+    </div>
+
+    </body>
+    </html>
